@@ -63,9 +63,9 @@
 @keyframes xbulb { 0%, 100% { opacity: 1; } 50% { opacity: .6; } }
 
 /* Text and buttons on the night sky */
-.xmas .hero__title { color: var(--x-cream); text-shadow: 0 4px 30px rgba(0, 0, 0, .35); }
+.xmas .hero__title { color: var(--x-cream); }
 .xmas .hero__title .line { border-bottom: 0; }
-.xmas .hero__title .line:nth-child(2) > span { color: var(--x-pink); text-shadow: 0 0 34px rgba(255, 111, 174, .45); }
+.xmas .hero__title .line:nth-child(2) > span { color: var(--x-pink); }
 .xmas .hero__lede, .xmas .section-lede { color: var(--x-cream-soft); }
 .xmas .section-lede a { color: var(--x-pink); }
 .xmas .section-title { color: var(--x-cream); }
