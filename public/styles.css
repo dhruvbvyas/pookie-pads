@@ -60,6 +60,9 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 body.is-locked { overflow: hidden; }
+/* No blinking text cursor when tapping ordinary text (e.g. with the browser's caret browsing on); form fields keep theirs */
+body { caret-color: transparent; }
+input, textarea, select, [contenteditable="true"] { caret-color: auto; }
 img { display: block; max-width: 100%; height: auto; }
 a { color: inherit; }
 button { font: inherit; color: inherit; }
@@ -655,6 +658,13 @@ section { position: relative; }
 .wa-pick__note[hidden] { display: none; }
 
 /* Coming soon: panty liners. A dark card so the white liners stand out */
+.gallery__film { margin: var(--space-4) 0 var(--space-5); text-align: center; }
+.gallery__film-title { margin: 0; font-family: var(--font-display); font-weight: 800; font-size: clamp(1.4rem, 3vw, 2rem); line-height: 1.1; }
+.film__frame {
+  max-width: 960px; margin: var(--space-3) auto 0; overflow: hidden; border-radius: var(--r-lg);
+  box-shadow: 0 24px 60px -28px rgba(59, 10, 42, .45);
+}
+.film__video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: var(--blush); }
 .soon { padding: var(--space-5) 0; }
 .soon__card {
   display: grid; gap: var(--space-3); align-items: center; overflow: hidden;
